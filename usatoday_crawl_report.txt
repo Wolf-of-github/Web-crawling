@@ -1,0 +1,34 @@
+Name: Ishaan Apte
+USC ID: 8428146401
+News site crawled: www.usatoday.com
+Number of threads: 16
+
+Fetch Statistics
+================
+# fetches attempted: 18288
+# fetches succeeded: 17866
+# fetches failed or aborted: 422
+
+Outgoing URLs
+==============
+Total URLs extracted: 2147019
+# unique URLs extracted: 251690
+# unique URLs within News Site: 72864
+# unique URLs outside News Site: 178826
+
+Status Codes
+============
+200: 17866
+404: 422
+
+File Sizes
+==========
+<1KB: 0
+1KB~<10KB: 1
+10KB~<100KB: 377
+100KB~<1MB: 17445
+>=1MB: 43
+
+Content Types
+=============
+text/html: 17866
